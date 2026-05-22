@@ -1,0 +1,20 @@
+# NWP Backend v7.0 Local Ignores
+__pycache__/
+*.pyc
+.codex
+
+# Output and run logs
+logs/
+*.log
+*.tar.gz
+*.log.log
+*.err
+*.out
+
+# Ignore massive simulation/run/dataset directories completely
+assimilation/
+simulation_engine/
+data/
+experiments/
+forecast/
+can_delete/
